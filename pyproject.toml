@@ -1,0 +1,14 @@
+[project]
+name = "videocharm-videobuilder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "lux", email = "contact@luxtsp.fr" }
+]
+
+requires-python = ">=3.13"
+dependencies = [
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+]
